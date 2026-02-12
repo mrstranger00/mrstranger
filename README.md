@@ -1,0 +1,2 @@
+# mrstranger
+Telegram bot creater
